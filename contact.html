@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Pratikosmos E-Library</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark"></span>
+        Pratikosmos
+      </a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="browse.html">Browse</a></li>
+          <li><a href="mybooks.html">My Books</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="theme-toggle">
+          <button id="themeDarkBtn" title="Dark mode">🌙</button>
+          <button id="themeLightBtn" title="Light mode">☀️</button>
+        </div>
+        <div class="nav-login-status" id="navLoginStatus"></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header container">
+    <h1>Get in touch</h1>
+    <p>Questions, feedback, or found a broken link? Send a message.</p>
+  </div>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container contact-wrap">
+
+      <div class="contact-info">
+        <h2>Let's talk</h2>
+        <p>This form doesn't send anywhere yet — there's no backend behind Pratikosmos — but the validation and submit flow below work exactly like a real contact form would.</p>
+        <ul>
+          <li><span>Project:</span> Pratikosmos E-Library</li>
+          <li><span>Built with:</span> HTML, CSS &amp; JavaScript only</li>
+          <li><span>Status:</span> Learning / portfolio project</li>
+        </ul>
+      </div>
+
+      <div class="contact-form card">
+        <form id="contactForm">
+          <div class="field">
+            <label for="contactName">Name</label>
+            <input type="text" id="contactName" required placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" required placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" required placeholder="What's on your mind?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        </form>
+        <p class="form-note" id="contactFormNote"></p>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Pratikosmos E-Library. All classic texts via Project Gutenberg.</span>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

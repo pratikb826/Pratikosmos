@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse — Pratikosmos E-Library</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark"></span>
+        Pratikosmos
+      </a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="browse.html" class="active">Browse</a></li>
+          <li><a href="mybooks.html">My Books</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="theme-toggle">
+          <button id="themeDarkBtn" title="Dark mode">🌙</button>
+          <button id="themeLightBtn" title="Light mode">☀️</button>
+        </div>
+        <div class="nav-login-status" id="navLoginStatus"></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header container">
+    <h1>Browse the library</h1>
+    <p>Search by title or author, or narrow things down by genre.</p>
+  </div>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="search-bar">
+        <span>🔍</span>
+        <input type="text" id="searchInput" placeholder="Search books, authors...">
+      </div>
+
+      <div class="genre-pills" id="genrePills">
+        <!-- filled in by js/browse.js -->
+      </div>
+
+      <div class="book-grid" id="browseGrid">
+        <!-- filled in by js/browse.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Book detail modal (shared markup) -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box card">
+      <button class="modal-close" id="modalCloseBtn">✕</button>
+      <div>
+        <div class="modal-cover" id="modalCoverSlot"></div>
+        <div class="modal-genre-tag" id="modalGenreTag"></div>
+      </div>
+      <div>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-author" id="modalAuthor"></p>
+        <div class="modal-rating">
+          <div class="rating-row" id="modalStars"></div>
+          <strong id="modalRatingNum"></strong>
+        </div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-actions">
+          <button class="btn btn-primary" id="modalReadBtn">Read Book</button>
+          <button class="btn btn-outline" id="modalSaveBtn">Save to My Books</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Pratikosmos E-Library. All classic texts via Project Gutenberg.</span>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/books-ui.js"></script>
+  <script src="js/browse.js"></script>
+</body>
+</html>

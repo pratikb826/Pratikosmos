@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Pratikosmos E-Library</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark"></span>
+        Pratikosmos
+      </a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="browse.html">Browse</a></li>
+          <li><a href="mybooks.html">My Books</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="theme-toggle">
+          <button id="themeDarkBtn" title="Dark mode">🌙</button>
+          <button id="themeLightBtn" title="Light mode">☀️</button>
+        </div>
+        <div class="nav-login-status" id="navLoginStatus"></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header container">
+    <h1>About Pratikosmos</h1>
+    <p>A small cosmos of classic books, built as a hands-on learning project.</p>
+  </div>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+
+      <div class="about-block">
+        <div>
+          <span class="eyebrow">The idea</span>
+          <h2>Why "Pratikosmos"?</h2>
+          <p>The name combines "Pratik" with "cosmos" — the idea of a whole universe of stories, always open, with no late fees and no waiting list. Every book here is a public-domain classic, freely available through Project Gutenberg.</p>
+          <p>Pratikosmos was built as a practice project using nothing but plain HTML, CSS, and JavaScript — no frameworks, no backend server, no database. Everything you see, including saved books and login, lives entirely in your own browser.</p>
+        </div>
+        <div class="card" style="padding: 28px;">
+          <h3 style="margin-bottom:12px;">Built with</h3>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:10px; color: var(--text-muted); font-size:14px;">
+            <li>🧱 Plain HTML5 for structure</li>
+            <li>🎨 Plain CSS3 with custom properties for theming</li>
+            <li>⚙️ Plain JavaScript (no frameworks)</li>
+            <li>💾 Browser localStorage instead of a real database</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="card stat-box">
+          <div class="stat-num" id="statBookCount">0</div>
+          <div class="stat-label">Books in the library</div>
+        </div>
+        <div class="card stat-box">
+          <div class="stat-num" id="statGenreCount">0</div>
+          <div class="stat-label">Genres to explore</div>
+        </div>
+        <div class="card stat-box">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Free to read</div>
+        </div>
+      </div>
+
+      <div class="about-block">
+        <div>
+          <span class="eyebrow">How it works</span>
+          <h2>No account needed to look around</h2>
+          <p>You can browse and read every book without signing up. Creating an account only unlocks "My Books", a personal shelf where you can save titles to come back to later.</p>
+          <a href="browse.html" class="btn btn-primary">Start browsing</a>
+        </div>
+        <div>
+          <span class="eyebrow">A note on honesty</span>
+          <h2>This is a demo, not a real service</h2>
+          <p>Because there's no backend, accounts aren't secure or permanent — clearing your browser's site data will remove your login and saved books. If you're using this project to learn web development, that's exactly the point: it shows what's possible with front-end code alone, and where a real backend would need to take over.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Pratikosmos E-Library. All classic texts via Project Gutenberg.</span>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script>
+    
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("statBookCount").textContent = BOOKS.length;
+      document.getElementById("statGenreCount").textContent = GENRES.length;
+    });
+  </script>
+</body>
+</html>

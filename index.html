@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pratikosmos E-Library</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+ 
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <img src="images/haha.jpeg" alt="Pratikosmosphoto" class="logo-img">
+        <span class="logo-mark"></span>
+        Pratikosmos
+      </a>          
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="browse.html">Browse</a></li>
+          <li><a href="mybooks.html">My Books</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="theme-toggle">
+          <button id="themeDarkBtn" title="Dark mode">🌙</button>
+          <button id="themeLightBtn" title="Light mode">☀️</button>
+        </div>
+        <div class="nav-login-status" id="navLoginStatus"></div>
+      </div>
+    </div>
+  </header>
+c 
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <span class="eyebrow">A digital library, built for wandering</span>
+      <h1>Find Your Next Book</h1>
+      <p>Explore the wide collection of books from the comfort of your home</p>
+      <div class="hero-actions">
+        <a href="browse.html" class="btn btn-primary">Browse the library</a>
+        <a href="about.html" class="btn btn-outline">What is Pratikosmos?</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Featured this week</h2>
+        <a href="browse.html">See the full library &rarr;</a>
+      </div>
+      <div class="book-grid" id="featuredGrid">
+      
+      </div>
+    </div>
+  </section>
+
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box card">
+      <button class="modal-close" id="modalCloseBtn">✕</button>
+      <div>
+        <div class="modal-cover" id="modalCoverSlot"></div>
+        <div class="modal-genre-tag" id="modalGenreTag"></div>
+      </div>
+      <div>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-author" id="modalAuthor"></p>
+        <div class="modal-rating">
+          <div class="rating-row" id="modalStars"></div>
+          <strong id="modalRatingNum"></strong>
+        </div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-actions">
+          <button class="btn btn-primary" id="modalReadBtn">Read Book</button>
+          <button class="btn btn-outline" id="modalSaveBtn">Save to My Books</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="toast" id="toast"></div>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Pratikosmos E-Library. All classic texts via Project Gutenberg.</span>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared scripts first, then this page's own script last -->
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/books-ui.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

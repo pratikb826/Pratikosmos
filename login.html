@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In — Pratikosmos E-Library</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark"></span>
+        Pratikosmos
+      </a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="browse.html">Browse</a></li>
+          <li><a href="mybooks.html">My Books</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="theme-toggle">
+          <button id="themeDarkBtn" title="Dark mode">🌙</button>
+          <button id="themeLightBtn" title="Light mode">☀️</button>
+        </div>
+        <div class="nav-login-status" id="navLoginStatus"></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="auth-wrap container">
+    <div class="auth-card card">
+
+      <div class="auth-tabs">
+        <button id="tabLogin" class="active">Log In</button>
+        <button id="tabSignup">Sign Up</button>
+      </div>
+
+      <!-- LOG IN FORM -->
+      <div id="loginPanel">
+        <h1>Welcome back</h1>
+        <p class="subtitle">Log in to reach your saved books.</p>
+
+        <form id="loginForm">
+          <div class="field">
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" required placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" required placeholder="••••••••">
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Log In</button>
+        </form>
+      </div>
+
+      <!-- SIGN UP FORM -->
+      <div id="signupPanel" style="display:none;">
+        <h1>Create your account</h1>
+        <p class="subtitle">Takes about ten seconds.</p>
+
+        <form id="signupForm">
+          <div class="field">
+            <label for="signupName">Name</label>
+            <input type="text" id="signupName" required placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="signupEmail">Email</label>
+            <input type="email" id="signupEmail" required placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="signupPassword">Password</label>
+            <input type="password" id="signupPassword" required placeholder="At least 6 characters" minlength="6">
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Sign Up</button>
+        </form>
+      </div>
+
+      <div class="auth-note">
+        This is a front-end only demo. There is no real server or database — your details are simply remembered by this browser (via <code>localStorage</code>), so no password is actually needed to "log in" as a returning email.
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Pratikosmos E-Library. All classic texts via Project Gutenberg.</span>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
